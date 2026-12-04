@@ -16,7 +16,7 @@ Investment teams screen thousands of stocks. This project asks whether fundament
 
 ## Results
 
-![Model comparison](results/model_comparison.png)
+![Model comparison](model_comparison.png)
 
 | Model | Accuracy | Recall: No Buy | Recall: Buy |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Investment teams screen thousands of stocks. This project asks whether fundament
 
 The decision tree was selected because it catches 65% of No-Buy stocks (vs. 54% for the random forest) at a cost of less than one point of accuracy, which fits the goal of avoiding bad investments. PE ratio, market cap, and EPS carry the most weight.
 
-![Decision tree feature importance](results/decision_tree_feature_importance.png)
+![Decision tree feature importance](decision_tree_feature_importance.png)
 
 ## Limitations
 

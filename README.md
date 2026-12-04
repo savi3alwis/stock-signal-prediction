@@ -37,7 +37,7 @@ The decision tree was selected because it catches 65% of No-Buy stocks (vs. 54% 
 - Tree depths were chosen using test accuracy, so scores are likely slightly optimistic
 - Imputation, outlier caps, and feature selection used the full dataset before the train/test split
 
-**Next steps:** cross-validated model selection, out-of-time validation on earlier years, and multi-class signals.
+**Next steps:** train/test model across several and more recent years, include multi-class signals (Strong Buy, Strong Sell), cross-validated model selection.
 
 ## Run it
 

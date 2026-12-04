@@ -16,7 +16,7 @@ Investment teams screen thousands of stocks. This project asks whether fundament
 
 ## Results
 
-![Model comparison](model_comparison.png)
+![Model comparison](results/model_comparison.png)
 
 | Model | Accuracy | Recall: No Buy | Recall: Buy |
 | --- | --- | --- | --- |
@@ -41,7 +41,10 @@ The decision tree was selected because it catches 65% of No-Buy stocks (vs. 54% 
 
 ## Run it
 
-1. Download the data (see [data/README.md](results/data/README.md)).
+1. Download the 200+ Financial Indicators of US Stocks (2018) [data](https://www.kaggle.com/datasets/cnic92/200-financial-indicators-of-us-stocks-20142018/data?select=2018_Financial_Data.csv) and save as:
+```
+data/2018_financial_data.csv
+```
 2. Install dependencies and open the notebook:
 
 ```

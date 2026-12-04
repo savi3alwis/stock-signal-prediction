@@ -41,7 +41,7 @@ The decision tree was selected because it catches 65% of No-Buy stocks (vs. 54% 
 
 ## Run it
 
-1. Download the 200+ Financial Indicators of US Stocks (2018) [data](https://www.kaggle.com/datasets/cnic92/200-financial-indicators-of-us-stocks-20142018/data?select=2018_Financial_Data.csv) and save as:
+1. Download the 200+ Financial Indicators of US Stocks (2018) [data](https://www.kaggle.com/datasets/cnic92/200-financial-indicators-of-us-stocks-20142018/data?select=2018_Financial_Data.csv) (see data/2018_Financial_Data.csv). Save as:
 ```
 data/2018_financial_data.csv
 ```
